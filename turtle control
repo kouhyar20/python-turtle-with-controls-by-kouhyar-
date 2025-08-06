@@ -1,0 +1,76 @@
+import keyboard
+import turtle
+
+t = turtle.Pen()
+
+while 1:
+    if keyboard.is_pressed('.'):
+        t.right(30)
+    elif keyboard.is_pressed(','):
+        t.left(30)
+    elif keyboard.is_pressed('f'):
+        t.forward(10)
+    elif keyboard.is_pressed('b'):
+        t.backward(10)
+    elif keyboard.is_pressed('i'):
+        t.speed(0)
+    elif keyboard.is_pressed('o'):
+        t.speed(1)
+    elif keyboard.is_pressed('1'):
+        t.color('blue')
+    elif keyboard.is_pressed('2'):
+        t.color('red')
+    elif keyboard.is_pressed('3'):
+        t.color('yellow')
+    elif keyboard.is_pressed('4'):
+        t.color('green')
+    elif keyboard.is_pressed('5'):
+        t.color('#FF2DD1')
+    elif keyboard.is_pressed('6'):
+        t.color('orange')
+    elif keyboard.is_pressed('7'):
+        t.color('purple')
+    elif keyboard.is_pressed('8'):
+        t.color('black')
+    elif keyboard.is_pressed('9'):
+        t.color('white')
+    elif keyboard.is_pressed('u'):
+        t.penup()
+    elif keyboard.is_pressed('d'):
+        t.pendown()
+    elif keyboard.is_pressed('q'):
+        t.pensize(2)
+    elif keyboard.is_pressed('w'):
+        t.pensize(5)
+    elif keyboard.is_pressed('e'):
+        t.pensize(8)
+    elif keyboard.is_pressed('['):
+        t.shape('turtle')
+    elif keyboard.is_pressed(']'):
+        t.shape('classic')
+    elif keyboard.is_pressed('z'):
+        t.begin_fill()
+    elif keyboard.is_pressed('x'):
+        t.end_fill()
+    elif keyboard.is_pressed('c'):
+        t.circle(10)
+    elif keyboard.is_pressed('v'):
+        t.circle(30)
+    elif keyboard.is_pressed('n'):
+        t.circle(50)
+    elif keyboard.is_pressed('r'):
+        turtle.bgcolor('red')
+    elif keyboard.is_pressed('g'):
+        turtle.bgcolor('green')
+    elif keyboard.is_pressed('y'):
+        turtle.bgcolor('yellow')
+    elif keyboard.is_pressed('p'):
+        turtle.bgcolor('blue')
+    elif keyboard.is_pressed('h'):
+        t.hideturtle()
+    elif keyboard.is_pressed('s'):
+        t.showturtle()
+    elif keyboard.is_pressed('t'):
+        turtle.bgcolor('white')
+
+
